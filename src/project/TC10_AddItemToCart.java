@@ -13,8 +13,11 @@ public class TC10_AddItemToCart extends Utility {
         start_report("Verify adding item to cart");
 
         loginToSauceDemo();
+        
+        pause(1000);
 
         doClick(repo.addBackpack);
+        pause(1000);
 
         String actualCount = fetchText(repo.cartBadge);
 

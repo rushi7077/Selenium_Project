@@ -13,12 +13,15 @@ public class TC15_Logout extends Utility {
         start_report("Verify logout functionality");
 
         loginToSauceDemo();
+        pause(1000);
 
-        // Open menu
+
         doClick(repo.mnubtn);
+        pause(1000);
 
-        // Click logout
+
         doClick(repo.logoutbtn);
+        pause(1000);
 
         String actualUrl = driver.getCurrentUrl();
 

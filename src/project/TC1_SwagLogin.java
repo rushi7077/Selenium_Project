@@ -33,6 +33,7 @@ public class TC1_SwagLogin extends Utility {
 				markStatus("fail",unal.get(i)+" is not logged in.");
 				driver.navigate().refresh();
 			}
+			pause(1000);
 		}
 		
 	}

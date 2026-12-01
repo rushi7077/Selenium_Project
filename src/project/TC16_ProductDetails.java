@@ -13,15 +13,18 @@ public class TC16_ProductDetails extends Utility {
         start_report("Verify opening product details");
 
         loginToSauceDemo();
+        pause(1000);
 
-        // Get first product name
+
         String expectedName = driver.findElements(repo.productNames)
                 .get(0).getText();
+        pause(1000);
 
-        // Click first product
+
         driver.findElements(repo.productNames).get(0).click();
+        pause(1000);
 
-        // Fetch product detail name
+
         String actualName = fetchText(repo.productDetailName);
 
         System.out.println("Expected Product: " + expectedName);

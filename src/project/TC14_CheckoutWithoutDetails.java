@@ -15,18 +15,21 @@ public class TC14_CheckoutWithoutDetails extends Utility {
         start_report("Verify checkout validation without customer details");
 
         loginToSauceDemo();
+        pause(1000);
 
-        // Add product
+
         doClick(repo.addBackpack);
+        pause(1000);
 
-        // Open cart
         doClick(repo.cartIcon);
+        pause(1000);
 
-        // Click checkout
         doClick(repo.checkoutBtn);
+        pause(1000);
 
-        // Click continue without entering details
+
         doClick(repo.continueBtn);
+        pause(1000);
 
         String actualMsg = fetchText(repo.checkoutError);
 

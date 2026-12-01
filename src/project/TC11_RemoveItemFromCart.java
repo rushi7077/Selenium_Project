@@ -13,12 +13,17 @@ public class TC11_RemoveItemFromCart extends Utility {
         start_report("Verify removing item from cart");
 
         loginToSauceDemo();
+        
+        pause(1000);
 
         doClick(repo.addBackpack);
+        pause(1000);
 
         doClick(repo.cartIcon);
+        pause(1000);
 
         doClick(repo.removeBackpack);
+        pause(1000);
 
         int actualCount = driver.findElements(repo.cartItems).size();
 

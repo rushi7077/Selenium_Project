@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SauceDemo Automation Suite]" guice-stage="DEVELOPMENT">
+  <test name="SauceDemo Test Cases">
+    <classes>
+      <class name="project.TC1_SwagLogin"/>
+      <class name="project.TC2_InvalidPassword"/>
+      <class name="project.TC3_EmptyLoginField"/>
+      <class name="project.TC4_LockedUserLogin"/>
+      <class name="project.TC5_ProductList"/>
+      <class name="project.TC6_SortProductsAZ"/>
+      <class name="project.TC7_SortProductsZA"/>
+      <class name="project.TC8_SortPriceLowToHigh"/>
+      <class name="project.TC9_SortPriceHighToLow"/>
+      <class name="project.TC10_AddItemToCart"/>
+      <class name="project.TC11_RemoveItemFromCart"/>
+      <class name="project.TC12_VerifyCartBadge"/>
+      <class name="project.TC13_CheckoutWithValidData"/>
+      <class name="project.TC14_CheckoutWithoutDetails"/>
+      <class name="project.TC15_Logout"/>
+      <class name="project.TC16_ProductDetails"/>
+      <class name="project.TC17_EndToEndPurchase"/>
+    </classes>
+  </test> <!-- SauceDemo Test Cases -->
+  <test name="SauceDemo Test Cases(failed)">
+    <classes>
+      <class name="project.TC1_SwagLogin">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="open_browser"/>
+          <include name="initReport"/>
+          <include name="close_browser"/>
+        </methods>
+      </class> <!-- project.TC1_SwagLogin -->
+      <class name="project.TC6_SortProductsAZ">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC6_SortProductsAZ -->
+      <class name="project.TC3_EmptyLoginField">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC3_EmptyLoginField -->
+      <class name="project.TC2_InvalidPassword">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC2_InvalidPassword -->
+      <class name="project.TC4_LockedUserLogin">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC4_LockedUserLogin -->
+      <class name="project.TC11_RemoveItemFromCart">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC11_RemoveItemFromCart -->
+      <class name="project.TC13_CheckoutWithValidData">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC13_CheckoutWithValidData -->
+      <class name="project.TC17_EndToEndPurchase">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC17_EndToEndPurchase -->
+      <class name="project.TC12_VerifyCartBadge">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC12_VerifyCartBadge -->
+      <class name="project.TC15_Logout">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC15_Logout -->
+      <class name="project.TC7_SortProductsZA">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC7_SortProductsZA -->
+      <class name="project.TC8_SortPriceLowToHigh">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC8_SortPriceLowToHigh -->
+      <class name="project.TC5_ProductList">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC5_ProductList -->
+      <class name="project.TC10_AddItemToCart">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC10_AddItemToCart -->
+      <class name="project.TC16_ProductDetails">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC16_ProductDetails -->
+      <class name="project.TC9_SortPriceHighToLow">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+        </methods>
+      </class> <!-- project.TC9_SortPriceHighToLow -->
+      <class name="project.TC14_CheckoutWithoutDetails">
+        <methods>
+          <include name="afterEachTest"/>
+          <include name="beforeEachTest"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- project.TC14_CheckoutWithoutDetails -->
+    </classes>
+  </test> <!-- SauceDemo Test Cases(failed) -->
+</suite> <!-- Failed suite [SauceDemo Automation Suite] -->

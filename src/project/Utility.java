@@ -29,7 +29,7 @@ import com.aventstack.extentreports.reporter.ExtentHtmlReporter;
 
 public class Utility {
 
-    WebDriver driver;
+    static WebDriver driver;
 
     static ExtentHtmlReporter htmlReporter;
     static ExtentReports report;
@@ -80,7 +80,7 @@ public class Utility {
 
 
 
-@BeforeMethod
+@BeforeTest
 public void open_browser() {
 
     System.out.println("========== OPENING BROWSER ==========");
@@ -90,14 +90,14 @@ public void open_browser() {
     driver.manage().window().maximize();
 
     driver.manage().timeouts().implicitlyWait(
-            Duration.ofSeconds(30));
+            Duration.ofSeconds(8));
 
     open_url("https://www.saucedemo.com/");
 
     System.out.println("Browser Opened Successfully");
 }
 
-@AfterMethod
+@AfterTest
 public void close_browser() {
 
     System.out.println("========== CLOSING BROWSER ==========");
@@ -160,17 +160,33 @@ public void close_browser() {
     }
     
 
-public void loginToSauceDemo() {
+    public void loginToSauceDemo() {
 
-    SwagRepository repo = new SwagRepository();
+        SwagRepository repo = new SwagRepository();
 
-    sendData(repo.emailobj, "standard_user");
+        System.out.println("Checking current browser page...");
 
-    sendData(repo.passobj, "secret_sauce");
+        if (driver.findElements(repo.emailobj).isEmpty()) {
 
-    doClick(repo.btnobj);
+            System.out.println("Previous session found. Logging out...");
 
-}
+            doClick(repo.mnubtn);
+
+            doClick(repo.logoutbtn);
+
+        }
+
+        System.out.println("Entering login credentials...");
+
+        sendData(repo.emailobj, "standard_user");
+
+        sendData(repo.passobj, "secret_sauce");
+
+        doClick(repo.btnobj);
+
+        System.out.println("Login completed successfully.");
+
+    }
 
 
     public ArrayList<String> read_excel(
@@ -200,5 +216,20 @@ public void loginToSauceDemo() {
         }
 
         return al;
+    }
+    @BeforeMethod
+    public void beforeEachTest() {
+
+        System.out.println(
+            "========== STARTING TEST: "
+            + Thread.currentThread().getStackTrace()[2].getMethodName()
+            + " =========="
+        );
+    }
+
+    @AfterMethod
+    public void afterEachTest() {
+
+        System.out.println("========== TEST COMPLETED ==========");
     }
 }

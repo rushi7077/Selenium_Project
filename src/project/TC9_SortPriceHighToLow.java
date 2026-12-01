@@ -16,35 +16,45 @@ public class TC9_SortPriceHighToLow extends Utility {
 
         start_report("Verify price sorting from high to low");
 
+
         loginToSauceDemo();
+        pause(1000);
+
 
         Select sort = new Select(driver.findElement(repo.sortDropdown));
+        pause(1000);
 
-        sort.selectByValue("hilo");
+        sort.selectByVisibleText("Price (high to low)");
+        pause(1000);
 
-        ArrayList<Double> actual = new ArrayList<>();
+        ArrayList<Double> actual = new ArrayList<Double>();
 
-        ArrayList<Double> expected = new ArrayList<>();
+        ArrayList<Double> expected = new ArrayList<Double>();
 
-        for (int i = 0; i < driver.findElements(repo.productPrices).size(); i++) {
+        for(int i = 0; i < driver.findElements(repo.productPrices).size(); i++) {
 
             String price = driver.findElements(repo.productPrices)
                     .get(i).getText().replace("$", "");
 
             actual.add(Double.parseDouble(price));
+
         }
+
 
         expected.addAll(actual);
 
         Collections.sort(expected, Collections.reverseOrder());
 
-        if (actual.equals(expected)) {
 
-            markStatus("pass", "Products are sorted from highest to lowest price.");
+        if(actual.equals(expected)) {
 
-        } else {
+            markStatus("pass", "Products sorted successfully from high to low price.");
 
-            markStatus("fail", "Price sorting from high to low is incorrect.");
+        }
+        else {
+
+            markStatus("fail", "Products are not sorted from high to low price.");
+
         }
 
     }

@@ -20,26 +20,26 @@ public class TC13_CheckoutWithValidData extends Utility {
 
         loginToSauceDemo();
 
-        // Add product to cart
+        pause(1000);
         doClick(repo.addBackpack);
 
-        // Open cart
+        pause(1000);
         doClick(repo.cartIcon);
 
-        // Checkout
+        pause(1000);
         doClick(repo.checkoutBtn);
 
-        // Enter customer details
+   
         sendData(repo.firstName, fname);
 
         sendData(repo.lastName, lname);
 
         sendData(repo.postalCode, zipcode);
 
-        // Continue checkout
+        pause(1000);
         doClick(repo.continueBtn);
 
-        // Finish order
+        pause(1000);
         doClick(repo.finishBtn);
 
         String actualMsg = fetchText(repo.orderConfirmation);

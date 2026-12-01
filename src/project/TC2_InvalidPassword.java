@@ -20,6 +20,7 @@ public class TC2_InvalidPassword extends Utility {
 
         sendData(repo.emailobj, username);
         sendData(repo.passobj, password);
+        pause(1000);
 
         doClick(repo.btnobj);
 

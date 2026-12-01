@@ -13,6 +13,7 @@ public class TC5_ProductList extends Utility {
         start_report("Verify all products are displayed");
 
         loginToSauceDemo();
+        pause(1000);
 
         int totalProducts = driver.findElements(repo.productList).size();
 
@@ -53,6 +54,7 @@ public class TC5_ProductList extends Utility {
 
                 markStatus("fail", "Product " + (i + 1) + " details are missing.");
             }
+            pause(1000);
         }
 
     }

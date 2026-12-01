@@ -12,9 +12,10 @@ public class TC3_EmptyLoginField extends Utility {
 
         start_report("Verifying error messages for empty login fields");
 
-        // 1. Both fields empty
+
 
         doClick(repo.btnobj);
+        pause(1000);
 
         if (driver.findElement(repo.errorCont).isDisplayed()) {
 
@@ -27,9 +28,10 @@ public class TC3_EmptyLoginField extends Utility {
 
         driver.navigate().refresh();
 
-        // 2. Username empty
+
 
         sendData(repo.passobj, "secret_sauce");
+        pause(1000);
 
         doClick(repo.btnobj);
 
@@ -44,9 +46,10 @@ public class TC3_EmptyLoginField extends Utility {
 
         driver.navigate().refresh();
 
-        // 3. Password empty
+
 
         sendData(repo.emailobj, "standard_user");
+        pause(1000);
 
         doClick(repo.btnobj);
 

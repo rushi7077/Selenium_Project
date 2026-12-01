@@ -20,7 +20,7 @@ public class TC4_LockedUserLogin extends Utility {
 
         sendData(repo.emailobj, username);
         sendData(repo.passobj, password);
-
+        pause(1000);
         doClick(repo.btnobj);
 
         String actualMsg = fetchText(repo.errorCont);

@@ -13,12 +13,16 @@ public class TC12_VerifyCartBadge extends Utility {
         start_report("Verify cart badge count");
 
         loginToSauceDemo();
+        pause(1000);
 
         doClick(repo.addBackpack);
+        pause(1000);
 
         doClick(repo.addBikeLight);
+        pause(1000);
 
         doClick(repo.addBoltTShirt);
+        pause(1000);
 
         String actualCount = fetchText(repo.cartBadge);
 

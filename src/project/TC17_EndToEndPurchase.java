@@ -13,46 +13,50 @@ public class TC17_EndToEndPurchase extends Utility {
 
         start_report("Verify complete end-to-end purchase flow");
 
-        // STEP 1: Login
+
         loginToSauceDemo();
+        pause(1000);
 
         markStatus("info", "User logged in successfully.");
 
-        // STEP 2: Sort products
+
         Select sort = new Select(driver.findElement(repo.sortDropdown));
+        pause(1000);
 
         sort.selectByValue("az");
+        pause(1000);
 
         markStatus("info", "Products sorted from A-Z.");
 
-        // STEP 3: Add product to cart
+
         doClick(repo.addBackpack);
+        pause(1000);
 
         markStatus("info", "Product added to cart.");
 
-        // STEP 4: Open cart
+        pause(1000);
         doClick(repo.cartIcon);
 
         markStatus("info", "Shopping cart opened.");
-
-        // STEP 5: Checkout
+        pause(1000);
         doClick(repo.checkoutBtn);
 
-        // STEP 6: Enter customer details
+        pause(1000);
         sendData(repo.firstName, "Rushikesh");
 
         sendData(repo.lastName, "Baravkar");
 
         sendData(repo.postalCode, "411001");
+        pause(1000);
 
         doClick(repo.continueBtn);
 
         markStatus("info", "Customer details entered successfully.");
 
-        // STEP 7: Finish purchase
+        pause(1000);
         doClick(repo.finishBtn);
 
-        // STEP 8: Verify order confirmation
+
         String actualMsg = fetchText(repo.orderConfirmation);
 
         String expectedMsg = "Thank you for your order!";
@@ -68,7 +72,7 @@ public class TC17_EndToEndPurchase extends Utility {
             return;
         }
 
-        // STEP 9: Logout
+
         doClick(repo.mnubtn);
 
         doClick(repo.logoutbtn);

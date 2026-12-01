@@ -16,10 +16,13 @@ public class TC6_SortProductsAZ extends Utility {
         start_report("Verify sorting products A-Z");
 
         loginToSauceDemo();
+        pause(1000);
 
         Select sort = new Select(driver.findElement(repo.sortDropdown));
+        pause(1000);
 
         sort.selectByVisibleText("Name (A to Z)");
+        pause(1000);
 
         ArrayList<String> actual = new ArrayList<>();
 
@@ -28,6 +31,7 @@ public class TC6_SortProductsAZ extends Utility {
         for(int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
 
             actual.add(driver.findElements(repo.productNames).get(i).getText());
+            pause(1000);
         }
 
         expected.addAll(actual);

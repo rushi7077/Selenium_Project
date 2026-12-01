@@ -16,15 +16,18 @@ public class TC7_SortProductsZA extends Utility {
 
         start_report("Verify products sorting from Z-A");
 
-        // Login
-        loginToSauceDemo();
 
-        // Select sorting option Z-A
+        loginToSauceDemo();
+        pause(1000);
+
+
         Select sort = new Select(driver.findElement(repo.sortDropdown));
+        pause(1000);
 
         sort.selectByVisibleText("Name (Z to A)");
+        pause(1000);
 
-        // Store actual product names
+
         ArrayList<String> actual = new ArrayList<String>();
 
         ArrayList<String> expected = new ArrayList<String>();
@@ -32,15 +35,16 @@ public class TC7_SortProductsZA extends Utility {
         for(int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
 
             actual.add(driver.findElements(repo.productNames).get(i).getText());
+            pause(1000);
 
         }
 
-        // Create expected sorted list
+
         expected.addAll(actual);
 
         Collections.sort(expected, Collections.reverseOrder());
 
-        // Verify sorting
+
         if(actual.equals(expected)) {
 
             markStatus("pass", "Products sorted successfully from Z-A.");
