@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test name="Swag Login Test">
+    <classes>
+      <class name="project.TC1_SwagLogin"/>
+      <class name="project.TC2_InvalidPassword"/>
+       <class name="project.TC3_EmptyLoginField"/>
+       <class name="project.TC4_LockedUserLogin"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

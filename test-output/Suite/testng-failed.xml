@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test name="Swag Login Test">
+    <classes>
+      <class name="project.TC1_SwagLogin"/>
+      <class name="project.TC2_InvalidPassword"/>
+      <class name="project.TC3_EmptyLoginField"/>
+      <class name="project.TC4_LockedUserLogin"/>
+    </classes>
+  </test> <!-- Swag Login Test -->
+</suite> <!-- Failed suite [Suite] -->
