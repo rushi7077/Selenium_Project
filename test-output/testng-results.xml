@@ -2,32 +2,32 @@
 <testng-results total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-01T13:29:13Z" name="Default suite" finished-at="2026-12-01T13:29:21Z" duration-ms="7656">
+  <suite started-at="2026-12-01T13:42:15Z" name="Default suite" finished-at="2026-12-01T13:42:23Z" duration-ms="7286">
     <groups>
     </groups>
-    <test started-at="2026-12-01T13:29:13Z" name="Default test" finished-at="2026-12-01T13:29:21Z" duration-ms="7656">
-      <class name="project.TC17_EndToEndPurchase">
-        <test-method is-config="true" signature="initReport()[pri:0, instance:project.TC17_EndToEndPurchase@5f9edf14]" started-at="2026-12-01T18:59:13Z" name="initReport" finished-at="2026-12-01T18:59:13Z" duration-ms="91" status="PASS">
+    <test started-at="2026-12-01T13:42:15Z" name="Default test" finished-at="2026-12-01T13:42:23Z" duration-ms="7286">
+      <class name="project.TC7_SortProductsZA">
+        <test-method is-config="true" signature="initReport()[pri:0, instance:project.TC7_SortProductsZA@5f9edf14]" started-at="2026-12-01T19:12:15Z" name="initReport" finished-at="2026-12-01T19:12:15Z" duration-ms="102" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initReport -->
-        <test-method is-config="true" signature="open_browser()[pri:0, instance:project.TC17_EndToEndPurchase@5f9edf14]" started-at="2026-12-01T18:59:13Z" name="open_browser" finished-at="2026-12-01T18:59:19Z" duration-ms="6035" status="PASS">
+        <test-method is-config="true" signature="open_browser()[pri:0, instance:project.TC7_SortProductsZA@5f9edf14]" started-at="2026-12-01T19:12:15Z" name="open_browser" finished-at="2026-12-01T19:12:21Z" duration-ms="5407" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- open_browser -->
-        <test-method signature="test()[pri:17, instance:project.TC17_EndToEndPurchase@5f9edf14]" started-at="2026-12-01T18:59:19Z" name="test" finished-at="2026-12-01T18:59:20Z" duration-ms="1029" status="PASS">
+        <test-method signature="test()[pri:7, instance:project.TC7_SortProductsZA@5f9edf14]" started-at="2026-12-01T19:12:21Z" name="test" finished-at="2026-12-01T19:12:22Z" duration-ms="911" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- test -->
-        <test-method is-config="true" signature="close_browser()[pri:0, instance:project.TC17_EndToEndPurchase@5f9edf14]" started-at="2026-12-01T18:59:20Z" name="close_browser" finished-at="2026-12-01T18:59:21Z" duration-ms="585" status="PASS">
+        <test-method is-config="true" signature="close_browser()[pri:0, instance:project.TC7_SortProductsZA@5f9edf14]" started-at="2026-12-01T19:12:22Z" name="close_browser" finished-at="2026-12-01T19:12:23Z" duration-ms="958" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close_browser -->
-        <test-method is-config="true" signature="endReport()[pri:0, instance:project.TC17_EndToEndPurchase@5f9edf14]" started-at="2026-12-01T18:59:21Z" name="endReport" finished-at="2026-12-01T18:59:21Z" duration-ms="224" status="PASS">
+        <test-method is-config="true" signature="endReport()[pri:0, instance:project.TC7_SortProductsZA@5f9edf14]" started-at="2026-12-01T19:12:23Z" name="endReport" finished-at="2026-12-01T19:12:23Z" duration-ms="212" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- endReport -->
-      </class> <!-- project.TC17_EndToEndPurchase -->
+      </class> <!-- project.TC7_SortProductsZA -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -1,4 +1,3 @@
-
 package project;
 
 import java.util.ArrayList;
@@ -14,19 +13,19 @@ public class TC6_SortProductsAZ extends Utility {
     @Test(priority = 6)
     public void test() {
 
-        start_report("Verify products sorting from A-Z");
+        start_report("Verify sorting products A-Z");
 
         loginToSauceDemo();
 
         Select sort = new Select(driver.findElement(repo.sortDropdown));
 
-        sort.selectByValue("az");
+        sort.selectByVisibleText("Name (A to Z)");
 
         ArrayList<String> actual = new ArrayList<>();
 
         ArrayList<String> expected = new ArrayList<>();
 
-        for (int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
+        for(int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
 
             actual.add(driver.findElements(repo.productNames).get(i).getText());
         }
@@ -35,15 +34,14 @@ public class TC6_SortProductsAZ extends Utility {
 
         Collections.sort(expected);
 
-        if (actual.equals(expected)) {
+        if(actual.equals(expected)) {
 
-            markStatus("pass", "Products are sorted alphabetically from A-Z.");
+            markStatus("pass", "Products sorted successfully A-Z.");
 
         } else {
 
-            markStatus("fail", "Products are not sorted from A-Z.");
+            markStatus("fail", "Products sorting A-Z failed.");
         }
 
     }
-
 }

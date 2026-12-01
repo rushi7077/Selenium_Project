@@ -17,6 +17,8 @@ public class SwagRepository {
     By logoutbtn = By.id("logout_sidebar_link");
 
     // PRODUCT PAGE MODULE
+    
+    
     By productList = By.className("inventory_item");
 
     By productNames = By.className("inventory_item_name");

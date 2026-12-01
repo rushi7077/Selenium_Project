@@ -1,12 +1,45 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
+
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
-  <test name="Swag Login Test">
-    <classes>
-      <class name="project.TC1_SwagLogin"/>
-      <class name="project.TC2_InvalidPassword"/>
-       <class name="project.TC3_EmptyLoginField"/>
-       <class name="project.TC4_LockedUserLogin"/>
-    </classes>
-  </test> <!-- Test -->
-</suite> <!-- Suite -->
+
+<suite name="SauceDemo Automation Suite">
+
+    <test name="SauceDemo Login, Product, Cart and Checkout Tests">
+
+        <classes>
+
+            <!-- Login Module -->
+            <class name="project.TC1_SwagLogin"/>
+            <class name="project.TC2_InvalidPassword"/>
+            <class name="project.TC3_EmptyLoginField"/>
+            <class name="project.TC4_LockedUserLogin"/>
+
+            <!-- Product Page Module -->
+            <class name="project.TC5_ProductList"/>
+            <class name="project.TC6_SortProductsAZ"/>
+            <class name="project.TC7_SortProductsZA"/>
+            <class name="project.TC8_SortPriceLowToHigh"/>
+            <class name="project.TC9_SortPriceHighToLow"/>
+
+            <!-- Cart Module -->
+            <class name="project.TC10_AddItemToCart"/>
+            <class name="project.TC11_RemoveItemFromCart"/>
+            <class name="project.TC12_VerifyCartBadge"/>
+
+            <!-- Checkout Module -->
+            <class name="project.TC13_CheckoutWithValidData"/>
+            <class name="project.TC14_CheckoutWithoutDetails"/>
+
+            <!-- Navigation Module -->
+            <class name="project.TC15_Logout"/>
+            <class name="project.TC16_ProductDetails"/>
+
+            <!-- End-to-End Scenario -->
+            <class name="project.TC17_EndToEndPurchase"/>
+
+        </classes>
+
+    </test>
+
+</suite>

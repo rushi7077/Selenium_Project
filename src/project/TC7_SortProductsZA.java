@@ -16,32 +16,40 @@ public class TC7_SortProductsZA extends Utility {
 
         start_report("Verify products sorting from Z-A");
 
+        // Login
         loginToSauceDemo();
 
+        // Select sorting option Z-A
         Select sort = new Select(driver.findElement(repo.sortDropdown));
 
-        sort.selectByValue("za");
+        sort.selectByVisibleText("Name (Z to A)");
 
-        ArrayList<String> actual = new ArrayList<>();
+        // Store actual product names
+        ArrayList<String> actual = new ArrayList<String>();
 
-        ArrayList<String> expected = new ArrayList<>();
+        ArrayList<String> expected = new ArrayList<String>();
 
-        for (int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
+        for(int i = 0; i < driver.findElements(repo.productNames).size(); i++) {
 
             actual.add(driver.findElements(repo.productNames).get(i).getText());
+
         }
 
+        // Create expected sorted list
         expected.addAll(actual);
 
         Collections.sort(expected, Collections.reverseOrder());
 
-        if (actual.equals(expected)) {
+        // Verify sorting
+        if(actual.equals(expected)) {
 
-            markStatus("pass", "Products are sorted alphabetically from Z-A.");
+            markStatus("pass", "Products sorted successfully from Z-A.");
 
-        } else {
+        }
+        else {
 
             markStatus("fail", "Products are not sorted from Z-A.");
+
         }
 
     }
